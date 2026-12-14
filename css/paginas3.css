@@ -190,14 +190,18 @@ body.within {
 }
 
 .within-titulo{
-    margin-top: 20px;
-    width: 80% !important; /* El  obliga a que esta regla mande sobre las demás */
-    height: auto; /* Asegúrate de que el alto sea automático para no deformarla */
+        margin-top: 20px;
+        width: 20% ;
 }
 
 .within-titulovideo {
     color: #702e2e;
 
+}
+
+.within-desc{
+    
+    color: #670303;
 }
 
 
@@ -252,9 +256,9 @@ body.within {
 
 /* JEDI ================= JEDI ================= JEDI */
 
-    .jedi1-titulo{
+    .within-titulo{
         margin-top: 20px;
-        width: 34% !important ;
+        width: 80% ;
         /* background-color: #888; */
     }
 
@@ -312,40 +316,21 @@ body.within {
         margin-left: 26%;
 }
 
+/* within ================= within ================= within */
+    .within-titulo {
+        margin-top: 20px;
+        width: 40% ; 
+    }
+
 }
 
-/* JEDI ================= JEDI ================= JEDI */
 
-    .jedi1-titulo{
-        margin-top: 20px;
-        width: 22% ;
-        /* background-color: #888; */
-    }
 
-    .jedi2-titulo{
-        /* background-color: #888; */
-        margin-top: 20px;
-        width: 22% ;
-        margin-bottom: 40px;
-    }
+/* Dentro de tu @media para monitores */
+
+
+
 
 /* mass effect ================= mass effect ================= mass effect */
-.effect2-titulo {
-    margin: 20px auto; 
-    width: 450px;      
-    max-width: 90%;    
-}
-
-.effect3-titulo{
-    margin: 20px auto; 
-    width: 500px;      
-    max-width: 90%; 
-}
-
-.effect4-titulo{
-    margin: 20px auto; 
-    width: 450px;      
-    max-width: 90%; 
-}
 
 
