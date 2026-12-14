@@ -1,0 +1,351 @@
+/* Cabecera de la página */
+.juego-header {
+    text-align: center;
+}
+
+.juego-footer {
+    text-align: center;
+    margin-top: 40px;
+}
+
+
+
+/* El botón de volver */
+.btn-volver {
+    display: inline-block;
+    color: #ffffff;
+    text-decoration: none;
+    padding: 10px 20px;
+    border-radius: 8px;
+    margin-bottom: 20px;
+    border: 1px solid #444;
+    transition: all 0.3s ease;
+    background-color: #14c9e1;
+}
+
+
+.btn-volver:hover {
+    background-color: #3a3a3a;
+    border-color: #00ffcc; /* Toque neón al pasar el ratón */
+    transform: translateX(-5px); /* Se mueve un poco hacia la izquierda */
+}
+
+/* imagen del título */
+.titulo-juego {
+    display: block;    /* 1. La convertimos en bloque rígido */
+    margin: 0 auto;    /* 3. ¡LA MAGIA! Centrado automático */
+}
+
+/* Cuadrícula para los vídeos (Móvil por defecto) */
+.video-grid {
+    display: grid;
+    grid-template-columns: 1fr; /* 1 columna en móvil */
+    gap: 30px;
+    padding: 20px;
+    max-width: 1200px;
+    margin: 0 auto; /* Centra la cuadrícula en la pantalla */
+   
+}
+
+/* Contenedor responsivo para que el iframe no se rompa */
+.video-container {
+    position: relative;
+    width: 100%;
+    aspect-ratio: 16 / 9; /* Mantiene la proporción panorámica perfecta */
+    background-color: #000; /* Fondo negro mientras carga el vídeo */
+    border-radius: 12px;
+    overflow: hidden; /* Corta las esquinas rectas del vídeo para que sean redondas */
+    box-shadow: 20px 30px 40px rgba(0.9, 0.9, 0.9, 0.9);
+    
+}
+
+/* Ajustamos el iframe para que llene el contenedor */
+.video-container iframe {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    border: none;
+}
+
+/* ESTILOS PARA EL NUEVO TEXTO */
+.info-video {
+    padding: 15px 10px; /* Un poco de aire alrededor del texto */
+    text-align: left; /* Queda más profesional leer de izquierda a derecha */
+}
+
+.titulo-video {
+    color: #ffffff;
+    font-size: 1.3rem;
+    margin: 0 0 8px 0; /* Margen solo por abajo para separarlo de la descripción */
+    letter-spacing: 1px;
+}
+
+
+.desc-video {
+    color: #bbbbbb; /* Un gris intermedio */
+    font-size: 0.95rem;
+    line-height: 1.5; /* Separa un poco las líneas para que se lea mejor */
+    margin: 0;
+}
+
+/* 3. LA CAJA DE MÚSICA OSCURA */
+.musica {
+    border-radius: 12px;
+    padding: 20px; /* Padding superior extra para no chocar con el icono */
+    text-align: center;
+    color: #ffffff;
+    box-shadow: 5px 10px 20px rgba(0, 0, 0, 0.636);
+}
+
+.musica h2 {
+    margin-top: 0;
+    font-size: 1.5rem;
+    color: #000000;
+}
+
+.musica p {
+    font-size: 1rem;
+    margin-bottom: 20px;
+}
+
+/* 4. LA LISTA DE CANCIONES (¡Sin puntos negros!) */
+.lista-musica {
+    list-style-type: none; /* ¡MAGIA! Borramos los puntos negros por defecto */
+    padding: 0;
+    margin: 0;
+    text-align: left;
+    margin-left: 3%;
+}
+
+.lista-musica li {
+    margin-bottom: 15px; /* Separación entre canciones para que respiren */
+}
+
+.lista-musica a {
+    color: #fafcfc; 
+    font-size: 1rem;
+    transition: color 0.3s ease;
+    text-decoration: none;
+}
+
+.lista-musica a:hover {
+    color: #0c0c0c; /* Se vuelve blanco al pasar el ratón */
+}
+
+.linea-divisoria {
+    border: none; /* 1. Quitamos el diseño antiguo del navegador */
+    height: 3px; /* 2. El grosor de la línea */
+    background-color: #000000; /* 3. El color de tu paleta de Miles Morales */
+    width: 80%; /* 5. Hace que no toque los bordes de la pantalla (queda más elegante) */
+    border-radius: 5px; /* 6. Suaviza las puntas haciéndolas redondas */
+}
+
+.video-placeholder {
+    width: 100%;
+    aspect-ratio: 16 / 9; /* Mantiene la forma del vídeo */
+    background: linear-gradient(45deg, #1a1a1a, #333);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    border-radius: 12px;
+    border: 2px dashed #444; /* Estilo de 'hueco por rellenar' */
+    color: #888;
+}
+
+.texto-proximamente {
+    font-size: 1.5rem;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.fecha-estreno {
+    font-size: 0.9rem;
+    margin-top: 10px;
+    color: #ff0000; /* El rojo de Spider-Man para resaltar la fecha */
+}
+
+
+/* FUENTES */
+
+@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Oswald:wght@200..700&family=Permanent+Marker&family=Rock+Salt&display=swap');
+
+
+/* evilwithin ================= evilwithin ================= evilwithin */
+
+body.within {
+    background-color: #e3e1e1;
+    background-image: url('../img/monitor/fondoevilwithin.jpg');
+    background-size: cover;    /* Para que cubra toda la pantalla sin repetirse feo */
+    background-attachment: fixed; /* Para que el fondo no se mueva al hacer scroll */
+    background-position: center;
+}
+
+.within-btn {
+    margin-top: 10px;
+    background-color: #e81b1b;
+    color:#36271f
+}
+
+.within-titulo{
+    margin-top: 20px;
+    width: 80% !important; /* El  obliga a que esta regla mande sobre las demás */
+    height: auto; /* Asegúrate de que el alto sea automático para no deformarla */
+}
+
+.within-titulovideo {
+    color: #702e2e;
+
+}
+
+
+
+/* .within2-titulo{
+    width: 55% !important;
+    margin-top: 20px;
+    margin-bottom: 40px;
+} */
+
+.within1-container {
+  border: 2px solid #e81b1b;
+
+}
+
+
+.within-musica {
+    background: #000000a3; /* Un fondo más sutil para que no pese tanto visualmente */
+    border: 1px solid #e81b1b;
+    font-family: "Permanent Marker", cursive;
+    color: #e81b1b;
+}
+
+.within-lista-musica {
+    color: rgb(214, 219, 223);
+}
+
+/* .todo-within {
+    background-color: rgba(206, 17, 10, 0.434); 
+    padding: 10px;
+    border-radius: 12px;
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.84); 
+} */
+
+/* =========================================
+   ESTILO DE LA LÍNEA SEPARADORA
+   ========================================= */
+
+
+/* Pantallas grandes (Tablets y Monitores) */
+@media (min-width: 768px) {
+
+    .video-grid {
+        display: grid;
+        /* Crea 2 columnas iguales (1 fracción cada una) */
+        grid-template-columns: repeat(2, 1fr); 
+        gap: 30px; /* Añade un espacio de 30px entre los vídeos */
+        padding: 40px; /* Da un poco de aire alrededor de la cuadrícula */
+    }
+
+}
+
+/* JEDI ================= JEDI ================= JEDI */
+
+    .jedi1-titulo{
+        margin-top: 20px;
+        width: 34% !important ;
+        /* background-color: #888; */
+    }
+
+    .jedi2-titulo{
+        width: 33% !important;
+        /* background-color: #888; */
+        margin-top: 40px;
+        margin-bottom: 40px;
+    }
+
+
+
+
+
+ /* 3. PANTALLAS GRANDES (Monitores: 1024px o más)
+   ========================================= */
+@media (min-width: 1024px) {
+
+    .titulo-video {
+        font-size: 1.8rem;
+    }
+
+    .video-grid {
+
+        grid-template-columns: repeat(4, 1fr); 
+        max-width: 1700px; /* Evita que la web se estire infinitamente en monitores gigantes */
+        margin: 0 auto; /* Centra toda la cuadrícula en la pantalla */
+    }
+
+    .desc-video {
+        color: #bbbbbb; /* Un gris intermedio */
+        font-size: 1rem;
+        line-height: 1.5; /* Separa un poco las líneas para que se lea mejor */
+        margin: 0;
+    }
+
+    .musica p {
+        font-size: 1.2rem;
+    }
+
+    .musica{
+        margin-left: auto;
+        margin-right: auto;
+        display: block;    /* 1. La convertimos en bloque rígido */
+        width: 50%;        
+        grid-column: 1 / -1; /* Esto le dice: 'ocupa desde la columna 1 hasta el final' */
+        margin-top: 40px;
+    }
+
+    .lista-musica {
+        list-style-type: none; /* ¡MAGIA! Borramos los puntos negros por defecto */
+        padding: 0;
+        margin: 0;
+        text-align: left;
+        margin-left: 26%;
+}
+
+}
+
+/* JEDI ================= JEDI ================= JEDI */
+
+    .jedi1-titulo{
+        margin-top: 20px;
+        width: 22% ;
+        /* background-color: #888; */
+    }
+
+    .jedi2-titulo{
+        /* background-color: #888; */
+        margin-top: 20px;
+        width: 22% ;
+        margin-bottom: 40px;
+    }
+
+/* mass effect ================= mass effect ================= mass effect */
+.effect2-titulo {
+    margin: 20px auto; 
+    width: 450px;      
+    max-width: 90%;    
+}
+
+.effect3-titulo{
+    margin: 20px auto; 
+    width: 500px;      
+    max-width: 90%; 
+}
+
+.effect4-titulo{
+    margin: 20px auto; 
+    width: 450px;      
+    max-width: 90%; 
+}
+
+
