@@ -24,11 +24,7 @@
 }
 
 
-.btn-volver:hover {
-    background-color: #3a3a3a;
-    border-color: #00ffcc; /* Toque neón al pasar el ratón */
-    transform: translateX(-5px); /* Se mueve un poco hacia la izquierda */
-}
+
 
 /* imagen del título */
 .titulo-juego {
@@ -190,8 +186,9 @@ body.within {
 }
 
 .within-titulo{
-        margin-top: 20px;
-        width: 20% ;
+    margin: 20px auto; 
+    width: 260px;      
+    max-width: 80%; 
 }
 
 .within-titulovideo {
@@ -200,8 +197,7 @@ body.within {
 }
 
 .within-desc{
-    
-    color: #670303;
+    color: #aa1e1e;
 }
 
 
@@ -236,6 +232,51 @@ body.within {
     box-shadow: 0 0 20px rgba(0, 0, 0, 0.84); 
 } */
 
+/* =========SAINTS  ROW =========*/
+
+body.sainsrow {
+    background-color: #7008d9;
+    background-image: url('../img/monitor/sainstrow-fondo.jpg');
+    background-size: cover;    /* Para que cubra toda la pantalla sin repetirse feo */
+    background-attachment: fixed; /* Para que el fondo no se mueva al hacer scroll */
+    background-position: center;
+}
+
+.sainsrow-btn {
+    margin-top: 10px;
+    background-color: #833bb7;
+    border: 2px solid #4e0f7c;
+    color:#0c0c0c
+}
+
+.sainsrow-titulo{
+    margin: 20px auto; 
+    width: 260px;      
+    max-width: 80%; 
+}
+
+.todo-sainsrow {
+    background-color: #000000a3; /* Un fondo más sutil para que no pese tanto visualmente */
+    border: 1px solid #833bb7;
+    border-radius: 7px;
+}
+
+.sainsrow-placeholder {
+    background: #0b0212;
+}
+
+.sainsrow-musica {
+    background: #31094d; /* Un fondo más sutil para que no pese tanto visualmente */
+    border: 1px solid #833bb7;
+    font-family: "Permanent Marker", cursive;
+    color: #be82e0;
+}
+
+.sainsrow-lista-musica {
+    color: rgb(214, 219, 223);
+}
+
+
 /* =========================================
    ESTILO DE LA LÍNEA SEPARADORA
    ========================================= */
@@ -254,20 +295,7 @@ body.within {
 
 }
 
-/* JEDI ================= JEDI ================= JEDI */
 
-    .within-titulo{
-        margin-top: 20px;
-        width: 80% ;
-        /* background-color: #888; */
-    }
-
-    .jedi2-titulo{
-        width: 33% !important;
-        /* background-color: #888; */
-        margin-top: 40px;
-        margin-bottom: 40px;
-    }
 
 
 
@@ -318,19 +346,32 @@ body.within {
 
 /* within ================= within ================= within */
     .within-titulo {
-        margin-top: 20px;
-        width: 40% ; 
+        margin: 20px auto; 
+        width: 500px;      
+        max-width: 90%; 
+    }
+
+/* ========== Saints Row ==================== */
+
+    .sainsrow-btn:hover {
+        background-color: #40185e;
+        border-color: #270335; /* Toque neón al pasar el ratón */
+        color: #faf8f8;
+        transform: translateX(-5px); /* Se mueve un poco hacia la izquierda */
+    }
+
+    .sainsrow-titulo{
+        margin: 20px auto; 
+        width: 500px;      
+        max-width: 80%; 
+    }
+
+    .todo-sainsrow {
+        width: 90%;          /* Pon el ancho que quieras (80%, 1000px, 1200px, etc.) */
+        margin: 20px auto;   /* ¡La clave! Reparte el espacio por igual a izquierda y derecha */
     }
 
 }
 
-
-
-/* Dentro de tu @media para monitores */
-
-
-
-
-/* mass effect ================= mass effect ================= mass effect */
 
 
